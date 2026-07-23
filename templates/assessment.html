@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>Psychometric Assessment</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css' rel='stylesheet'>
+<style>
+body{background:#eef4ff;font-family:Arial,sans-serif;}
+.card{max-width:1200px;margin:30px auto;padding:20px;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.15);}
+.question{text-align:left;font-weight:600;}
+th,td{text-align:center;vertical-align:middle;}
+.section{background:#0d6efd;color:#fff;font-weight:bold;}
+</style>
+</head>
+<body>
+<div class='container'>
+<div class='card'>
+<h2 class='text-center text-primary'>🧠 AI Career Guidance System</h2>
+<h4 class='text-center'>Psychometric Assessment</h4>
+<form action='/recommendation' method='POST'>
+<table class='table table-bordered table-hover'>
+<thead class='table-primary'>
+<tr><th style='width:40%'>Question</th><th>Strongly Agree</th><th>Agree</th><th>Neutral</th><th>Disagree</th><th>Strongly Disagree</th></tr>
+</thead>
+<tbody>
+<tr><td colspan='6' class='section'>Section 1: Personality</td></tr>
+<tr>
+  <td class='question'>1. I enjoy solving difficult problems.</td>
+  <td><input type='radio' name='q1' value='5' required></td>
+  <td><input type='radio' name='q1' value='4'></td>
+  <td><input type='radio' name='q1' value='3'></td>
+  <td><input type='radio' name='q1' value='2'></td>
+  <td><input type='radio' name='q1' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>2. I like helping other people.</td>
+  <td><input type='radio' name='q2' value='5' required></td>
+  <td><input type='radio' name='q2' value='4'></td>
+  <td><input type='radio' name='q2' value='3'></td>
+  <td><input type='radio' name='q2' value='2'></td>
+  <td><input type='radio' name='q2' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>3. I enjoy taking leadership roles.</td>
+  <td><input type='radio' name='q3' value='5' required></td>
+  <td><input type='radio' name='q3' value='4'></td>
+  <td><input type='radio' name='q3' value='3'></td>
+  <td><input type='radio' name='q3' value='2'></td>
+  <td><input type='radio' name='q3' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>4. I remain calm under pressure.</td>
+  <td><input type='radio' name='q4' value='5' required></td>
+  <td><input type='radio' name='q4' value='4'></td>
+  <td><input type='radio' name='q4' value='3'></td>
+  <td><input type='radio' name='q4' value='2'></td>
+  <td><input type='radio' name='q4' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>5. I enjoy learning new technologies.</td>
+  <td><input type='radio' name='q5' value='5' required></td>
+  <td><input type='radio' name='q5' value='4'></td>
+  <td><input type='radio' name='q5' value='3'></td>
+  <td><input type='radio' name='q5' value='2'></td>
+  <td><input type='radio' name='q5' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>6. I enjoy working in teams.</td>
+  <td><input type='radio' name='q6' value='5' required></td>
+  <td><input type='radio' name='q6' value='4'></td>
+  <td><input type='radio' name='q6' value='3'></td>
+  <td><input type='radio' name='q6' value='2'></td>
+  <td><input type='radio' name='q6' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>7. I like planning before starting work.</td>
+  <td><input type='radio' name='q7' value='5' required></td>
+  <td><input type='radio' name='q7' value='4'></td>
+  <td><input type='radio' name='q7' value='3'></td>
+  <td><input type='radio' name='q7' value='2'></td>
+  <td><input type='radio' name='q7' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>8. I am creative and imaginative.</td>
+  <td><input type='radio' name='q8' value='5' required></td>
+  <td><input type='radio' name='q8' value='4'></td>
+  <td><input type='radio' name='q8' value='3'></td>
+  <td><input type='radio' name='q8' value='2'></td>
+  <td><input type='radio' name='q8' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>9. I enjoy making important decisions.</td>
+  <td><input type='radio' name='q9' value='5' required></td>
+  <td><input type='radio' name='q9' value='4'></td>
+  <td><input type='radio' name='q9' value='3'></td>
+  <td><input type='radio' name='q9' value='2'></td>
+  <td><input type='radio' name='q9' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>10. I complete tasks on time.</td>
+  <td><input type='radio' name='q10' value='5' required></td>
+  <td><input type='radio' name='q10' value='4'></td>
+  <td><input type='radio' name='q10' value='3'></td>
+  <td><input type='radio' name='q10' value='2'></td>
+  <td><input type='radio' name='q10' value='1'></td>
+</tr>
+<tr><td colspan='6' class='section'>Section 2: Career Interest (RIASEC)</td></tr>
+<tr>
+  <td class='question'>11. I enjoy writing computer programs.</td>
+  <td><input type='radio' name='q11' value='5' required></td>
+  <td><input type='radio' name='q11' value='4'></td>
+  <td><input type='radio' name='q11' value='3'></td>
+  <td><input type='radio' name='q11' value='2'></td>
+  <td><input type='radio' name='q11' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>12. I like conducting science experiments.</td>
+  <td><input type='radio' name='q12' value='5' required></td>
+  <td><input type='radio' name='q12' value='4'></td>
+  <td><input type='radio' name='q12' value='3'></td>
+  <td><input type='radio' name='q12' value='2'></td>
+  <td><input type='radio' name='q12' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>13. I enjoy drawing or designing.</td>
+  <td><input type='radio' name='q13' value='5' required></td>
+  <td><input type='radio' name='q13' value='4'></td>
+  <td><input type='radio' name='q13' value='3'></td>
+  <td><input type='radio' name='q13' value='2'></td>
+  <td><input type='radio' name='q13' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>14. I enjoy managing money or business.</td>
+  <td><input type='radio' name='q14' value='5' required></td>
+  <td><input type='radio' name='q14' value='4'></td>
+  <td><input type='radio' name='q14' value='3'></td>
+  <td><input type='radio' name='q14' value='2'></td>
+  <td><input type='radio' name='q14' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>15. I enjoy teaching people.</td>
+  <td><input type='radio' name='q15' value='5' required></td>
+  <td><input type='radio' name='q15' value='4'></td>
+  <td><input type='radio' name='q15' value='3'></td>
+  <td><input type='radio' name='q15' value='2'></td>
+  <td><input type='radio' name='q15' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>16. I like repairing machines or equipment.</td>
+  <td><input type='radio' name='q16' value='5' required></td>
+  <td><input type='radio' name='q16' value='4'></td>
+  <td><input type='radio' name='q16' value='3'></td>
+  <td><input type='radio' name='q16' value='2'></td>
+  <td><input type='radio' name='q16' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>17. I enjoy public speaking.</td>
+  <td><input type='radio' name='q17' value='5' required></td>
+  <td><input type='radio' name='q17' value='4'></td>
+  <td><input type='radio' name='q17' value='3'></td>
+  <td><input type='radio' name='q17' value='2'></td>
+  <td><input type='radio' name='q17' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>18. I enjoy collecting and analyzing data.</td>
+  <td><input type='radio' name='q18' value='5' required></td>
+  <td><input type='radio' name='q18' value='4'></td>
+  <td><input type='radio' name='q18' value='3'></td>
+  <td><input type='radio' name='q18' value='2'></td>
+  <td><input type='radio' name='q18' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>19. I enjoy organizing events.</td>
+  <td><input type='radio' name='q19' value='5' required></td>
+  <td><input type='radio' name='q19' value='4'></td>
+  <td><input type='radio' name='q19' value='3'></td>
+  <td><input type='radio' name='q19' value='2'></td>
+  <td><input type='radio' name='q19' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>20. I like creating videos, music, or artwork.</td>
+  <td><input type='radio' name='q20' value='5' required></td>
+  <td><input type='radio' name='q20' value='4'></td>
+  <td><input type='radio' name='q20' value='3'></td>
+  <td><input type='radio' name='q20' value='2'></td>
+  <td><input type='radio' name='q20' value='1'></td>
+</tr>
+<tr><td colspan='6' class='section'>Section 3: Aptitude & Thinking Style</td></tr>
+<tr>
+  <td class='question'>21. Mathematics is one of my favorite subjects.</td>
+  <td><input type='radio' name='q21' value='5' required></td>
+  <td><input type='radio' name='q21' value='4'></td>
+  <td><input type='radio' name='q21' value='3'></td>
+  <td><input type='radio' name='q21' value='2'></td>
+  <td><input type='radio' name='q21' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>22. I can recognize patterns quickly.</td>
+  <td><input type='radio' name='q22' value='5' required></td>
+  <td><input type='radio' name='q22' value='4'></td>
+  <td><input type='radio' name='q22' value='3'></td>
+  <td><input type='radio' name='q22' value='2'></td>
+  <td><input type='radio' name='q22' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>23. I enjoy logical reasoning puzzles.</td>
+  <td><input type='radio' name='q23' value='5' required></td>
+  <td><input type='radio' name='q23' value='4'></td>
+  <td><input type='radio' name='q23' value='3'></td>
+  <td><input type='radio' name='q23' value='2'></td>
+  <td><input type='radio' name='q23' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>24. I like reading books regularly.</td>
+  <td><input type='radio' name='q24' value='5' required></td>
+  <td><input type='radio' name='q24' value='4'></td>
+  <td><input type='radio' name='q24' value='3'></td>
+  <td><input type='radio' name='q24' value='2'></td>
+  <td><input type='radio' name='q24' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>25. I enjoy learning languages.</td>
+  <td><input type='radio' name='q25' value='5' required></td>
+  <td><input type='radio' name='q25' value='4'></td>
+  <td><input type='radio' name='q25' value='3'></td>
+  <td><input type='radio' name='q25' value='2'></td>
+  <td><input type='radio' name='q25' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>26. I can focus on one task for a long time.</td>
+  <td><input type='radio' name='q26' value='5' required></td>
+  <td><input type='radio' name='q26' value='4'></td>
+  <td><input type='radio' name='q26' value='3'></td>
+  <td><input type='radio' name='q26' value='2'></td>
+  <td><input type='radio' name='q26' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>27. I prefer practical work over theoretical work.</td>
+  <td><input type='radio' name='q27' value='5' required></td>
+  <td><input type='radio' name='q27' value='4'></td>
+  <td><input type='radio' name='q27' value='3'></td>
+  <td><input type='radio' name='q27' value='2'></td>
+  <td><input type='radio' name='q27' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>28. I enjoy researching topics in detail.</td>
+  <td><input type='radio' name='q28' value='5' required></td>
+  <td><input type='radio' name='q28' value='4'></td>
+  <td><input type='radio' name='q28' value='3'></td>
+  <td><input type='radio' name='q28' value='2'></td>
+  <td><input type='radio' name='q28' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>29. I like finding different solutions to one problem.</td>
+  <td><input type='radio' name='q29' value='5' required></td>
+  <td><input type='radio' name='q29' value='4'></td>
+  <td><input type='radio' name='q29' value='3'></td>
+  <td><input type='radio' name='q29' value='2'></td>
+  <td><input type='radio' name='q29' value='1'></td>
+</tr>
+<tr>
+  <td class='question'>30. I am excited about learning new skills.</td>
+  <td><input type='radio' name='q30' value='5' required></td>
+  <td><input type='radio' name='q30' value='4'></td>
+  <td><input type='radio' name='q30' value='3'></td>
+  <td><input type='radio' name='q30' value='2'></td>
+  <td><input type='radio' name='q30' value='1'></td>
+</tr>
+</tbody>
+</table>
+<div class='text-center my-4'>
+<button type='submit' class='btn btn-success btn-lg'>Submit Assessment</button>
+</div>
+</form>
+</div>
+</div>
+</body>
+</html>
